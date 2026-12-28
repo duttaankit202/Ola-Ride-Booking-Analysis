@@ -1,6 +1,6 @@
 # Ola Ride Booking Analysis
 
-*A data analytics portfolio project using SQL and Power BI*
+*A data analytics portfolio project using  MS-Excel , SQL and Power BI*
 
 **Author:** [Ankit Dutta]
 
@@ -24,22 +24,23 @@ Cancelled and incomplete rides mean lost bookings, and poor ratings can affect r
 
 ## Key Findings
 
-- **Success rate:** [X]% of [N] bookings were successful.
-- **Cancellations:** the most common reason was [reason], at [X]%.
-- **Revenue:** [payment method] contributed the most booking value.
-- **Vehicle type:** [type] had the highest total ride distance.
-- **Ratings:** [main pattern in driver and customer ratings].
+- **Success rate:** **62.18%** of **71,201** bookings were successful (44,271 rides).
+- **Cancellations:** the most common reason was **Personal & Car related issue** (by drivers), at **34.95%** of driver cancellations (4.45K rides). Among customer-cancelled rides, the top reason was **Driver is not moving towards pickup…** at **29.96%** (2.16K rides).
+- **Revenue:** **Cash** contributed the most booking value (over 13M), followed by UPI (nearly 10M).
+- **Vehicle type:** **Prime Sedan, Bike, and E-Bike** tied for the highest total ride distance at **161K** each.
+- **Ratings:** Both driver and customer ratings are **extremely consistent across all vehicle types**, hovering tightly around **4.00** (driver ratings range from 3.98 to 4.01, and customer ratings range from 3.99 to 4.01).
 
 ## Data
 
-- **Source:** [name and link, and say if it is synthetic]
-- **Size:** [rows] rows, covering [period]
+- **Source:** Dataset from ChatGpt using Prompt
+- **Size:** [71201] rows, covering [01-07-2026] to [30-07-2026]
 - **Main fields:** booking status, vehicle type, locations, booking value, payment method, ride distance and ratings
 
 ## Tools
 
 | Tool | Used for |
 |---|---|
+| Excel | Data Cleaning |
 | SQL Server | Querying the data |
 | Power BI | Interactive dashboard |
 
