@@ -2,7 +2,7 @@
 
 *A data analytics portfolio project using  MS-Excel , SQL and Power BI*
 
-**Author:** [Ankit Dutta]
+**Author:** **Ankit Dutta**
 
 > Independent portfolio project, not affiliated with or endorsed by Ola. The figures come from the project dataset and do not describe Ola's actual performance.
 
@@ -32,7 +32,7 @@ Cancelled and incomplete rides mean lost bookings, and poor ratings can affect r
 
 ## Data
 
-- **Source:** Dataset from ChatGpt using Prompt
+- **Source:** Dataset made from ChatGpt using Prompt
 - **Size:** [71201] rows, covering [01-07-2026] to [30-07-2026]
 - **Main fields:** booking status, vehicle type, locations, booking value, payment method, ride distance and ratings
 
@@ -41,7 +41,7 @@ Cancelled and incomplete rides mean lost bookings, and poor ratings can affect r
 | Tool | Used for |
 |---|---|
 | Excel | Data Cleaning |
-| SQL Server | Querying the data |
+| MySQL Workbench | Querying the data |
 | Power BI | Interactive dashboard |
 
 ## Project Workflow
