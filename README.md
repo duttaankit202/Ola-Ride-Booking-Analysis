@@ -79,6 +79,6 @@ screenshots/   dashboard images
 
 ## How to Reproduce
 
-1. Import `data/ola_dataset.csv` into SQL Server.
+1. Import `data/ola_dataset.csv` into MySQL.
 2. Run the queries in `sql/ola_queries.sql`, changing the table name if yours differs.
 3. Open `powerbi/ola_dashboard.pbix` in Power BI Desktop.
